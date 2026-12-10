@@ -1,0 +1,15 @@
+name: CD - Deploy Cake Website
+
+on:
+  push:
+    branches: [ main ]
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build Docker image
+        run: docker build -t cake-website .
+      - name: Deploy message
+        run: echo "Deploying Cake Website..."
