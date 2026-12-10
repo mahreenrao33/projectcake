@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home Made Cake - Login</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Login screen: username and password are both required -->
+    <div class="login-screen" id="loginScreen">
+        <div class="login-box">
+            <div class="cake-icon">🎂</div>
+            <h1>Home Made Cake</h1>
+            <p>Login to visit our website</p>
+
+            <form id="loginForm">
+                <label for="username">Login Name</label>
+                <input type="text" id="username" placeholder="Enter login name" required>
+
+                <label for="password">Password</label>
+                <input type="password" id="password" placeholder="Enter password" required>
+
+                <button type="submit">Login</button>
+                <p class="error" id="errorMessage"></p>
+            </form>
+        </div>
+    </div>
+
+    <!-- Website appears after correct login -->
+    <div id="website" class="hidden">
+        <header>
+            <a class="logo" href="#home">♡ Home Made Cake</a>
+            <nav>
+                <a href="#home">Home</a>
+                <a href="#about">About</a>
+                <a href="#cakes">Our Cakes</a>
+                <a href="#contact">Contact</a>
+            </nav>
+        </header>
+
+        <section class="hero" id="home">
+            <div class="hero-text">
+                <p class="tagline">FRESH • HOMEMADE • MADE WITH LOVE</p>
+                <h2>Sweet Cakes,<br><span>Happy Moments!</span></h2>
+                <p>Delicious homemade cakes for your special days.</p>
+                <a class="btn" href="#cakes">See Our Cakes</a>
+            </div>
+            <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?auto=format&fit=crop&w=900&q=85" alt="Chocolate cake">
+        </section>
+
+        <section class="section" id="about">
+            <h2>About Us</h2>
+            <p>Welcome to Home Made Cake! We make fresh and tasty cakes with love and care. Our cakes are perfect for birthdays, parties and every happy moment.</p>
+        </section>
+
+        <section class="section cakes" id="cakes">
+            <h2>Our Cakes</h2>
+            <div class="cake-list">
+                <div class="cake-card">
+                    <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?auto=format&fit=crop&w=700&q=85" alt="Chocolate cake">
+                    <h3>Chocolate Cake</h3>
+                    <p>Rich and creamy chocolate flavour.</p>
+                </div>
+                <div class="cake-card">
+                    <img src="https://images.unsplash.com/photo-1464349095431-e9a21285b5f3?auto=format&fit=crop&w=700&q=85" alt="Vanilla cake">
+                    <h3>Vanilla Cake</h3>
+                    <p>Soft, light and delicious.</p>
+                </div>
+                <div class="cake-card">
+                    <img src="https://images.unsplash.com/photo-1586788680434-30d324b2d46f?auto=format&fit=crop&w=700&q=85" alt="Strawberry cake">
+                    <h3>Strawberry Cake</h3>
+                    <p>Sweet cake with fruity flavour.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="section contact" id="contact">
+            <h2>Contact Us</h2>
+            <p>Want to order a cake? Contact us today!</p>
+            <p><strong>Phone:</strong> 0300-1234567</p>
+            <p><strong>Email:</strong> hello@homemadecake.com</p>
+        </section>
+
+        <footer>
+            <p>© 2026 Home Made Cake | Baked with Love ♡</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
